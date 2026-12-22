@@ -1,0 +1,391 @@
+profile_id,interests,event_id,title,description_text,tags_text,relevant
+P1,"data science, machine learning, artificial intelligence",54470728076425,UTD Global Live Virtual Info Sessions | International Education Week,"Celebrate International Education Week by sharing global learning opportunities with your network.
+
+UTD Global invites prospective students* to attend a Live Virtual Info Session and learn how UTD Global Pathways can help students prepare for graduate study at The University of Texas at Dallas. Register here: utd.link/utdglobalinfo
+
+Topics include:
+
+Admissions requirementsScholarships for eligible applicantsPathways to select master's degree programs:
+M.S. Business Analytics & AI
+M.S. Information Technology and Management
+M.S. Management Science
+M.S. Supply Chain 
+M.S. Computer Science
+M.S. Computer Engineering
+M.S. Electrical Engineering*These sessions are designed for students who are not currently enrolled at UT Dallas and are exploring future graduate study opportunities.",International Education Week iew,0
+P1,"data science, machine learning, artificial intelligence",54479058779761,Grace Series Lecture - Dr. Soneya Hossain,Have I Figured It All Out? A Beautiful Journey from Building Software to Building Trust,CS Computer-Science grace series,0
+P1,"data science, machine learning, artificial intelligence",52118180250222,MS Supply Chain Management and MS Management Science Info Session,"Info Session: Let us address your questions about the MS Supply Chain Management and MS Management Science programs, as well as the application process.
+
+This FREE virtual Microsoft Teams info session is open to all prospective students, including those nearing completion of their undergraduate degrees. This session will cover application procedures, program curriculum, and various degree requirements. All times are U.S. Central Time. The program also includes a question-and-answer period.
+
+You may visit the program webpage for more information:
+
+MS SCM: https://om.utdallas.edu/ms-scm/ or email SCM@utdallas.edu 
+
+MS MSc: https://om.utdallas.edu/ms-management/ or email MSc@utdallas.edu 
+
+JOIN INFO SESSION HERE: MS SCM and MSc Info Session",MS SCM MS Supply Chain Management ms management science msscm,0
+P1,"data science, machine learning, artificial intelligence",54256998669409,You Are Closer to a Master's Degree Than You Think!,"You may be closer to earning a master's degree at UT Dallas than you think!
+
+Join our graduate information session to explore two pathways that could make earning your master's degree easier and faster.
+
+Quick Admit: Eligible current and recent UT Dallas undergraduate students may qualify for a simplified graduate application process, including automatic admission or expedited review.
+
+Fast-Track: Qualified UT Dallas undergraduate students may begin taking graduate courses before completing their bachelor's degree, potentially earning up to 12 graduate credit hours that count toward both degrees.
+
+Explore two STEM-designated master's programs at the Naveen Jindal School of Management:
+
+MS in Supply Chain Management
+
+MS in Management Science
+
+Learn about program requirements, academic opportunities, career preparation, and graduate admission.
+
+Who Should Attend?
+
+Current UT Dallas undergraduate students, recent graduates, and prospective master's students interested in advancing their education.
+
+Cost: Free
+
+For upcoming information sessions and details, visit:
+
+https://jindal.utdallas.edu/calendar/ms-management-science
+
+Questions? Email scm@utdallas.edu.",supply chain management graduate admissions master's degree management science jsom ut dallas Quick Admit Fast-Track STEM  Copy,0
+P1,"data science, machine learning, artificial intelligence",54372603498342,Study Abroad World Trivia,"Ready to test your global knowledge and map out your next big adventure? Join the Office of International Education for an exciting hour of trivia and everything you need to know about studying abroad as a UT Dallas Comet!
+
+Tackle trivia rounds packed with cultural, geography, and international landmark questions while learning about UTD's study abroad opportunities.",study abroad iew,0
+P1,"data science, machine learning, artificial intelligence",54408781397640,Travel-themed friendship bracelets,"Odyssey Friendship Bracelet Table
+Stop by Odyssey’s welcome table during International Education Week to create a travel-inspired friendship bracelet, connect with returned study abroad students, hear their experiences, and learn about global cultures and study abroad opportunities. Join us for a fun and welcoming celebration of global learning!",iew,0
+P1,"data science, machine learning, artificial intelligence",54046863978102,Writing Community: Transforming Course Materials into Publications,"Facilitated by Provost Teaching Fellow, xtine Burrough, this recurring workshop, hosted on the third Thursday of the month, will foster a learning community of support for UT Dallas faculty who want to develop or refine their practice of the study and publication of teaching and learning. Register for calendar invitation.",faculty Writing Community,0
+P1,"data science, machine learning, artificial intelligence",53780752750282,Getting Unstuck from Depression 1x Workshop #9,"A single session workshop to help increase your understanding and knowledge about depression. Sessions focus on: 
+
+Understanding depression,  
+
+Exploring how thoughts and behaviors impact depression, and 
+
+Learning and practicing coping strategies to better manage depression.
+
+To join, simply click the Comet Calendar link at the start time. If you’d like reminders and an easier check-in, you can also message us at sccgroups@utdallas.edu to be added to the roster.
+
+Our workshops provide education and practical tools for managing common mental health concerns, similar to a training or class. Even though they are led by one of our therapists, workshops are not the same as therapy groups, as they are focused on learning and practicing skills rather than in-depth therapeutic process. All workshops are open to UTD students, and no group screening is required.",support group Mental health therapy student counseling center sccgroupsandworkshops workshop counseling Group support,0
+P1,"data science, machine learning, artificial intelligence",51907499399684,Unraveling Perfectionsim Skills Group,"Take a step toward self-acceptance and let go of the pressure to be perfect.
+
+If perfectionism is holding you back, join our skills-based group to explore how it shows up in your life and learn more adaptive ways of managing it. Through open conversation, supportive connection, and engaging activities, you’ll have space to practice new skills and grow in a welcoming environment.
+
+Skills-based groups are focused on building skills to help improve one’s life and tend to be based around a theme or topic (e.g., learning coping skills, distress management, improved self-compassion, etc.). This type of group is led by one of our therapists and includes a combination of both learning skills and sharing about personal experiences.
+
+For skills-based groups, if you are not a current or recent client of the SCC, please make an appointment to get started and note your interest in group therapy. You’ll complete intake paperwork and have a 30-minute “IC” (individual consultation) with one of our therapists, and then you’ll be added to the group roster.
+
+If you are a current or recent client of the SCC, reach out to our Groups & Workshops Coordinator at sccgroups@utdallas.edu to be added to the group roster.",Mental health Motivation therapy student counseling center sccgroupsandworkshops counseling Group add ADHD attention procrastination,0
+P1,"data science, machine learning, artificial intelligence",54443927954610,Data Science and Statistics Seminar by Dr. Patrick Brandt (UT Dallas EPPS),"Title: Forecasting Accurately in Space and Time (FAST): Explainability for End-Users
+
+Abstract: Quantitative forecasts of conflict and violence should be understandable for end-users, including governments, IOs, NGOs, journalists, and private enterprise. In this paper, we report our efforts at explanation in the context of a policy transfer activity: the Fast Forward: Forecasting Global Emerging Threats Competition. Along with conflict forecasts, this competition required teams to submit machine-generated explanations for each forecast, to be assessed by intelligence analysts. An explanation interface must do several things to effectively inform analysts, but most importantly we argue that explanations should contextualize the forecast, recognize its limits, and understand its applicability for a purpose. We found value in four elements of explanations:  (1) textual bottom-line-up-front summaries; (2) graphical representations of time trends alongside forecasts; (3) graphical representations of input data, including where the geographic unit sits in the global distribution; and (4) comparisons of the forecast to the global set of forecasts. We explain the development of our underlying models and the format and processes for generating explanations and visualizing results. This serves as an initial template for others to replicate, build on, and modify for their own purposes.
+
+Authors: Scott Robert Patterson, Patrick T. Brandt, Vito D’Orazio, Max Z. Margulies and Theodore McLauchlin",stat.fall2026,1
+P1,"data science, machine learning, artificial intelligence",54478995747213,Powering the AI Era: Energy-Efficient Power Delivery for Next-Generation 3D Ics by Professor Deukhyoun Heo (from Washington State University),"Bio: 
+
+Deukhyoun Heo (Fellow, IEEE) received his Ph.D. degree in electrical and computer engineering from the Georgia Institute of Technology in 2000. He joined National Semiconductor as a Senior Design Engineer in 2000 and Washington State University in 2003, where he is currently the Frank Brands Analog Distinguished Professor of Electrical Engineering.
+
+     He has authored approximately 200 publications, including 100 peer-reviewed journal papers and 100 international conference papers. His research focuses on energy-efficient power delivery and power management ICs for next-generation AI computing, high-efficiency hybrid DC–DC converters, intelligent power delivery networks for advanced 3D ICs, mm-wave/sub-THz transceivers, phased-array beamformers, and AI-assisted RF circuit design.
+
+     Dr. Heo has served on IEEE MTT-S technical program committees and as Associate Editor of IEEE Transactions on Circuits and Systems II: Express Briefs and IEEE Transactions on Microwave Theory and Techniques. He currently serves as Associate Editor of IEEE Transactions on Very Large Scale Integration (VLSI) Systems and IEEE Microwave and Wireless Technology Letters. His honors include the 2000 IEEE IMS Best Student Paper Award, NSF CAREER Award (2009), and IEEE Fellow elevation (2024).
+ 
+
+ 
+
+Abstract: 
+
+As artificial intelligence drives semiconductor integration beyond conventional 2D scaling, emerging 3D IC technologies—including through-silicon vias (TSVs), hybrid bonding, and monolithic 3D (M3D) integration—promise unprecedented computing performance and density. Yet, a critical bottleneck remains: how can we efficiently deliver massive power to increasingly dense, low-voltage AI processors?
+
+This talk addresses this challenge through innovative high-step-down hybrid DC–DC converters that combine switched-capacitor and inductor-based architectures for efficient power delivery from high-voltage buses to sub-1-V computing loads. Reconfigurable single- and multi-output converters are introduced to reduce power losses and improve power density. Looking ahead, we envision intelligent, workload-adaptive power delivery networks that integrate converter reconfiguration, voltage–frequency islands, and learning-assisted optimization to redefine energy efficiency in next-generation AI computing systems.",,1
+P1,"data science, machine learning, artificial intelligence",54483735803787,"Lecture by Nan Z. Da: ""The Forest of Inference""","Abstract: Shakespeare's Tragedy of King Lear has been important to literary criticism, especially the contingent that worries about being wronged and about wronging others. It is in the discussion of Lear that the terms “data” and “critical data” show up in literary studies for the first time: “data” in an 1819 lecture by Samuel Coleridge and “critical data” in an influential 1987 essay by Stanley Cavell. Both critics saw in Lear an agonized relationship to the scientific method and other tenets of empiricism. Among other empirical difficulties, Lear successfully triggers the responses — such as over-identification, projection, transference, and punitiveness— that cause readers and playgoers to gravely misremember the plot and even stick with those mistakes. Lear is about this kind of vulnerability and has been probed for this vulnerability at least since Coleridge. No other work of literature has placed as much stress on interpretive validity. This talk will expand on the spot to which Lear pins literary criticism, the spot where data becomes inference, first described as significant and troublesome in Locke’s Essay Concerning Human Understanding. 
+
+Bio: Nan Z. Da is Associate Professor of English at The Johns Hopkins University. She has published extensively on a wide variety of subjects, ranging from nineteenth-century American literature to transatlantic philosophy--and from the history of Maoist trauma to the intersection of literary studies and the data sciences. She is the author of Intransitive Encounter: Sino-U.S. Literatures and the Limits of Exchange (Columbia University Press, 2018) and The Chinese Tragedy of King Lear (Princeton University Press, 2025). Her essays have appeared in journals such as New Left Review, PMLA, New Literary History, American Literary History, and Critical Inquiry. Professor Da is currently at work on two books: ""Disambiguation, a Tragedy: Criticism and Writing from the Chinese Diaspora"" and ""Literary Studies, Data Science, and the Future of Prejudice."" 
+
+Professor Da's lecture is co-sponsored by Language & Literature and the Center for Asian Studies.",,0
+P1,"data science, machine learning, artificial intelligence",54488129418682,"Modeling, Predicting, and Designing 3D Genome Organization","Featured Speaker Dr. Bin Zhang from Boston University presenting from 3-4pm in NSERL 3rd floor room RL 3.204
+
+Abstract:
+
+The genome’s three-dimensional folding is encoded in its sequence and shapes how genes are regulated, but turning that relationship into a quantitative, usable framework requires understanding the physical principles of folding, predicting structures where experiments are unavailable, and ultimately reversing the map to engineer function. Here I will describe a path through these three steps.
+
+We first use maximum entropy optimization to build nucleosome-resolution chromatin models consistent with experimental data. These models show that euchromatin forms condensed domains with short active regions on their surface, a picture that reconciles the compaction of euchromatin with its accessibility for transcription. Because experimental contact data are not always available, we next developed ChromoGen, a diffusion model that predicts ensembles of single-cell chromatin conformations from sequence-derived information. Our latest generalization extends ChromoGen to 20 Mb regions at 5 kb resolution, capturing structural heterogeneity without requiring any contact data.  Finally, we introduce CRAFT, a multimodal DNA language model that jointly predicts gene expression and Hi-C contacts and can be used to design sequences. By linking sequence, structure and function in one model, CRAFT moves from describing genome organization to programming it.",Seminar seminar series Biological Sciences biology seminar,1
+P1,"data science, machine learning, artificial intelligence",53664913114852,Fall 2026 Teaching Online Faculty Learning Community,"The Teaching Online Faculty Learning Community (FLC) will meet to support faculty who are currently teaching or preparing to teach hybrid, blended, or fully online courses. Participants will share ideas, discuss challenges, and explore practical approaches to creating effective and engaging online learning experiences.
+
+Faculty at all levels of experience with online teaching are welcome.  RSVP for calendar invitation.",ctl teaching online hybrid,0
+P2,"career development, internships, networking",53682395789692,JSOM - Undergraduate Walk-in Hours,"Do you have a quick question about your resume, upcoming interview, networking, LinkedIn and/or internships?  No appointment required. Walk-in career coaching is available during the posted time window.  This event is for JSOM Undergraduate Students.",,1
+P2,"career development, internships, networking",53576372596241,Virtual Information Session: Mapping Your Success with University Career Center's Resources for International Students ,"Discover the career development resources available at the University Career Center (UCC) in this virtual session. Whether you're exploring internships, job opportunities, or guidance on future career paths, the UCC team will share practical strategies and support to help you define and achieve your career goals. Join us to learn how to get a head start on your professional journey and make the most of the services available to international students like you!
+
+Brought to you by Intercultural Programs and the University Career Center.
+
+Be Globally Engaged!
+
+Photo by Sora Shimazaki on Pexels.",development Job UTDICP employment professional oncampus utdallas,1
+P2,"career development, internships, networking",53682633659296, JSOM Walk-In Hours - JSOM GRAD,"Do you have a quick question about your resume, upcoming interview, networking, LinkedIn and/or internships?  No appointment required. Walk-in career coaching is available during the posted time window.  This event is for JSOM Graduate Students.",,1
+P2,"career development, internships, networking",53948306103278,Connect with the MSITM Program Director,"Join us to learn more about the registration process, available classes, prerequisites, submitting official documents, internships, and more. You'll also have an opportunity to meet the program director, Michelle Bellamy, and ask questions.",webinar prospective students,1
+P2,"career development, internships, networking",54321155272031,UCC- Aflac Tabling,"Looking to explore career opportunities and connect with potential employers? Stop by our Employer Tabling Event with Aflac to learn about exciting opportunities and gain valuable insights into the industry.
+
+Event Details:
+
+Date: November 18, 2026
+Time: 11:30AM-1:00PM
+Location: Student Union 2nd Floor
+
+What They're Looking For:
+
+Majors: All Majors
+
+Why Attend?
+
+Network with recruiters from AflacLearn about company culture and career pathsAsk questions and get advice directly from industry professionalsDiscover how you can start your career with Aflac 
+
+Title(s) of Position(s)
+
+Life and Health AgentsInternship - Exploring a career in Insurance 
+
+Don’t miss this chance to make meaningful connections and explore new opportunities!
+
+Photography and video recording may occur at this event. By attending, you consent to being photographed and recorded for use by UT Dallas in promotional materials, social media, and university publications.",internships jobs careers employers ucc University Career Center Employer Event Employer Tabling,1
+P2,"career development, internships, networking",54408812068132,JSOM Study Abroad Multi-Event Day,"Join us for an afternoon of global engagement featuring Odyssey Bingo, a JSOM Abroad Information Session, and Speed Global Networking. Meet returned study abroad and exchange students, learn about international opportunities, enjoy refreshments, win prizes, and build connections with globally-minded peers.",iew,1
+P2,"career development, internships, networking",53744785452729, UCC- iScribe Tabling,"Looking to explore career opportunities and connect with potential employers? Stop by our Employer Tabling Event with the iScribe to learn about exciting opportunities and gain valuable insights into the industry.
+
+Event Details:
+
+Date: November 19th, 2026
+Time: 11:30AM-1:00PM
+Location: Student Union 2nd Floor
+
+What They're Looking For:
+
+Majors: Biology, Biochemistry, Chemistry, BIMS, Neuroscience, Psychology
+
+Why Attend?
+
+Network with recruiters from iScribe Learn about company culture and career pathsAsk questions and get advice directly from industry professionalsDiscover how you can start your career with iScribe Title(s) of Position(s)
+
+ScribeDon’t miss this chance to make meaningful connections and explore new opportunities!
+
+ 
+
+Photography and video recording may occur at this event. By attending, you consent to being photographed and recorded for use by UT Dallas in promotional materials, social media, and university publications.",internships jobs careers employers ucc University Career Center Employer Event Employer Tabling,1
+P2,"career development, internships, networking",53692505006185,Jonnson School: Engineer Your Future with Cary Kane,"Cary brings 24 years of experience in the semiconductor industry, primarily with Texas Instruments, where he has served in roles spanning applications, design, design management, and engineering leadership. He brings extensive technical expertise in Physical Design along with a passion for mentoring and developing future engineers.
+
+This informal, interactive session is your opportunity to ask questions about topics such as breaking into the semiconductor industry, transitioning from college to industry, technical career paths, internships, interviewing, professional development, leadership, and building a successful engineering career.
+
+Bring your questions and join the conversation!
+
+Register via 12twenty! Limited space. https://utdallas.12twenty.com/events/30006101379597",Fall 2026,1
+P2,"career development, internships, networking",54408833814630,JSOM Abroad Faculty-led Development Lunch and Learn,"Join the JSOM Abroad team to learn about faculty-led study abroad opportunities, available resources, funding options, and program support. Explore ways to engage globally and enhance the student experience. Lunch provided.",iew,1
+P2,"career development, internships, networking",53987609274135,"Gallagher Re   - Actuarial Information Session - November 20, 2026","Dear Actuarial Students and all interested in Actuarial Science,
+
+The UT Dallas Actuarial Program is pleased to host an Actuarial Career Day with Gallagher Re on Friday, November 20, 2026, from 12:30–2:30 p.m. in JO 4.102, Erik Jonsson Academic Center.
+
+Register here:
+
+https://forms.gle/ydHXeE6RY7GWhN59A
+
+Registration is free and helps us estimate the number of participants. Refreshments will be provided.
+
+This is a great opportunity to: 
+
+Learn more about Gallagher Re and actuarial career opportunities.
+
+Meet and network with practicing actuaries.
+
+Ask questions about actuarial careers and recruiting.
+
+Introduce yourself to the employer and discuss your actuarial studies and career goals.
+
+Please bring your resume and be prepared to talk about your experiences at UT Dallas and your future career plans.
+
+We look forward to seeing you there!
+
+ 
+
+Kind regards,
+
+Natalia Humphreys",Career Center Actuarial Program careers,1
+P2,"career development, internships, networking",53948310112279,Connect with the MSITM Program Director,"Join us to learn more about the registration process, available classes, prerequisites, submitting official documents, internships, and more. You'll also have an opportunity to meet the program director, Michelle Bellamy, and ask questions.",webinar prospective students,1
+P3,"sports, fitness, recreation",53781090487622,S.T.A.R.S. – Supportive Tabletop Alliance for Recreation and Socialization ,"Join us for a growing initiative from the UTD Student Counseling Center and Center for Students in Recovery: the S.T.A.R.S. (Supportive Tabletop Alliance for Recreation and Socialization) gaming community! Since Spring 2025, we have been offering students the chance to join in fun, connection, and adventure through the world of Dungeons & Dragons and other tabletop role-playing games.
+
+We have multiple groups running through the semester in a wide variety of times and days!
+
+Students: Are you ready to become part of a team and embark on epic adventures with your fellow students? Through S.T.A.R.S., we have created a safe, supportive space for students to explore new identities, share experiences and have fun together without any pressure or agenda. No, this isn’t a sneaky therapy session! It’s all about building community through fun.
+
+Faculty and Staff: We’re seeking staff and faculty members who are interested in volunteering as Dungeon Masters to lead our game campaigns. No prior experience is required - just a passion for storytelling and a willingness to help create a fun and inclusive experience. We will provide all the training and orientation you need to lead adventures!
+
+If you’re interested in joining, we encourage you to fill out this brief survey to share your availability and help grow and shape this exciting new community.
+
+Survey Link: https://utd.link/STARS 
+
+If you’d like to get involved or have any questions, please reach out to us at supportivegamers@utdallas.edu.",support group Mental health therapy gaming dnd sccgroupsandworkshops dungeonsanddragons workshop counseling Group support,1
+P3,"sports, fitness, recreation",53772230961689,Totally Toned,"A high-energy, full-body workout designed to help you sculpt and define your muscles while improving strength and endurance. This dynamic class combines a variety of toning exercises, including bodyweight movements, light weights, and resistance bands, to target all major muscle groups. Get ready to sweat, challenge yourself, and feel empowered in every move as you work toward your fitness goals in a fun and motivating environment!",,1
+P3,"sports, fitness, recreation",53772332995472,Body Combat,"Body Combat is a high-energy, non-contact cardio workout inspired by martial arts and combat sports. Set to powerful music, you’ll punch, kick, and strike your way through a total body workout that builds strength, improves coordination, and leaves you feeling empowered. No experience needed—just bring your energy!",,1
+P3,"sports, fitness, recreation",53772424078010,Body HIIT,"Crush your workout in just 30 minutes with Body HIIT—an intense, high-energy session focused on high-intensity interval training and dynamic bodyweight movements to boost strength, endurance, and athletic performance. Join with this class for a fast-paced, results-driven workout that’s perfect for all fitness levels.",,1
+P3,"sports, fitness, recreation",53772472580632,Body HIIT,"Crush your workout in just 30 minutes with Body HIIT—an intense, high-energy session focused on high-intensity interval training and dynamic bodyweight movements to boost strength, endurance, and athletic performance. Join with this class for a fast-paced, results-driven workout that’s perfect for all fitness levels.",,1
+P3,"sports, fitness, recreation",53772502085931,Body Combat,"Body Combat is a high-energy, non-contact cardio workout inspired by martial arts and combat sports. Set to powerful music, you’ll punch, kick, and strike your way through a total body workout that builds strength, improves coordination, and leaves you feeling empowered. No experience needed—just bring your energy!",,1
+P3,"sports, fitness, recreation",53771961404195,Totally Toned,"A high-energy, full-body workout designed to help you sculpt and define your muscles while improving strength and endurance. This dynamic class combines a variety of toning exercises, including bodyweight movements, light weights, and resistance bands, to target all major muscle groups. Get ready to sweat, challenge yourself, and feel empowered in every move as you work toward your fitness goals in a fun and motivating environment!",,1
+P3,"sports, fitness, recreation",53772534516997,Zumba ©,"This high energy, dance based class combines Latin-inspired music and dance moves with aerobic exercises. It is designed to be fun and effective for all fitness levels, combining low and high intensity intervals to provide a full body workout.",,1
+P3,"sports, fitness, recreation",54506076067060,Nostalgia Week: EDM Body Pump,"This full-body workout focuses on building strength and toning muscles using barbells and weights. You’ll target all major muscle groups, including the chest, back, arms, shoulders, abs, and legs. The class is designed around a variety of effective exercises—such as squats, presses, and lifts—that engage different muscle groups for a balanced, total-body workout. With a mix of strength-building movements, this class will help you enhance muscle definition, improve endurance, and boost overall strength.",,1
+P3,"sports, fitness, recreation",53417935173835,Stressbusters: BNRC Welcome in Wednesday,"Visit the Basic Needs Resource Center (BNRC) and learn about our resources and services! Everyone is invited to visit the BNRC lounge to relax, socialize, study, play board games or Nintendo Switch, and visit Temoc’s Closet, a free clothing closet for students. Hot tea and snacks provided!
+
+
+
+This event is part of Stressbusters, a collection of events and activities aimed at relieving anxiety around the time of finals. Check out the full Stressbusters schedule here: stressbusters.utdallas.edu/---
+
+For more information about the BNRC, please follow us on Instagram @utdbasicneeds. Please reach out to our team via email with any questions at basicneeds@utdallas.edu.",basic needs basic needs resource center,1
+P4,"volunteering, community service, social impact",53781090487622,S.T.A.R.S. – Supportive Tabletop Alliance for Recreation and Socialization ,"Join us for a growing initiative from the UTD Student Counseling Center and Center for Students in Recovery: the S.T.A.R.S. (Supportive Tabletop Alliance for Recreation and Socialization) gaming community! Since Spring 2025, we have been offering students the chance to join in fun, connection, and adventure through the world of Dungeons & Dragons and other tabletop role-playing games.
+
+We have multiple groups running through the semester in a wide variety of times and days!
+
+Students: Are you ready to become part of a team and embark on epic adventures with your fellow students? Through S.T.A.R.S., we have created a safe, supportive space for students to explore new identities, share experiences and have fun together without any pressure or agenda. No, this isn’t a sneaky therapy session! It’s all about building community through fun.
+
+Faculty and Staff: We’re seeking staff and faculty members who are interested in volunteering as Dungeon Masters to lead our game campaigns. No prior experience is required - just a passion for storytelling and a willingness to help create a fun and inclusive experience. We will provide all the training and orientation you need to lead adventures!
+
+If you’re interested in joining, we encourage you to fill out this brief survey to share your availability and help grow and shape this exciting new community.
+
+Survey Link: https://utd.link/STARS 
+
+If you’d like to get involved or have any questions, please reach out to us at supportivegamers@utdallas.edu.",support group Mental health therapy gaming dnd sccgroupsandworkshops dungeonsanddragons workshop counseling Group support,1
+P4,"volunteering, community service, social impact",54408913765094,JSOM Abroad on Social Media: Global Voices Abroad,"Follow the JSOM Instagram @jindal_utdallas during International Education Week as students currently studying abroad share their experiences, cultural discoveries, and life overseas through photos, videos, and firsthand stories. Discover destinations around the world and be inspired by their global journeys.",iew,0
+P4,"volunteering, community service, social impact",53690797266443,Mind Over Mirror - a CSR Support Group,"The Center for Students in Recovery hosts a student-led support group that explores the impact of body image on their perception of self and well-being.
+
+Mind Over Mirror will meet weekly on Tuesdays from 1:00pm - 2:00pm. Located in the CSR's office in SSB 4.500.
+
+No registration required. Walk-ins are always welcomed!",mentalhealth centerforstudentsinrecovery recovery utdcsr mindovermirror,0
+P4,"volunteering, community service, social impact",53772389534755,Mat Pilates,"This low-impact workout focuses on controlled movements and breath work to build deep core strength, improve alignment, and support overall body balance. Whether you’re new to Pilates or looking to refine your technique, come move with purpose and leave feeling longer, stronger, and more centered.",,0
+P4,"volunteering, community service, social impact",54046863978102,Writing Community: Transforming Course Materials into Publications,"Facilitated by Provost Teaching Fellow, xtine Burrough, this recurring workshop, hosted on the third Thursday of the month, will foster a learning community of support for UT Dallas faculty who want to develop or refine their practice of the study and publication of teaching and learning. Register for calendar invitation.",faculty Writing Community,0
+P4,"volunteering, community service, social impact",54248951465449,Neuroscience First Year Presentation: Kate Watson,"Please join us
+
+Tuesday, November 24, 2026
+
+4:00pm – 4:30pm CST
+
+NSERL 3.204
+
+for a First Year Presentation by
+
+ 
+
+Kate Watson
+
+University of Texas at Dallas
+
+ 
+
+The Role of Olfactory-Lateral Entorhinal Cortex Circuits in Social Memory
+
+Social memory is vital for all social species as it helps facilitate the reinforcement of positive social interactions and the avoidance of negative social interactions, a process that requires a myriad of sensory inputs to be effective. The lateral entorhinal cortex has been shown to be involved in both associative and social memory, and receives inputs from the olfactory bulbs. However, there has yet to be an established OFB-LEC circuit implicated in social memory. This study aims to explore possible olfactory-LEC circuits that are relevant to social memory and social behavior in mice.
+
+ 
+
+ 
+
+If you are unable to attend in person, a Teams link is provided below.
+
+ 
+
+Microsoft Teams meeting 
+
+Join: https://teams.microsoft.com/meet/242829897048314?p=Tq0wT1wOueXKsurXnT 
+
+Meeting ID: 242 829 897 048 314 
+
+Passcode: PP2xD9Bw",,0
+P4,"volunteering, community service, social impact",54497635702572,Card making with OSV for Refresh NTX,"Join the Office of Student Volunteerism for a relaxing hour of creativity and community impact! We are partnering with Refresh NTX (Refresh Frisco & Refresh Little Elm), a local nonprofit dedicated to ensuring every child has access to essential hygiene items.
+
+While Refresh NTX provides the shampoo, toothpaste, and soap, they rely on volunteers to provide the smiles. During this indoor session, volunteers will use blank cards, markers, and colored pencils to design bright, uplifting ""Refresh Cards"" that will be tucked directly into the hygiene packs distributed to local students.
+
+Register here!",,1
+P4,"volunteering, community service, social impact",53976719892292,Virtual Information Session: Indian Students Association (ISA) Orientation ,"Join the Indian Students Association (ISA) to learn practical tips and guidance for transitioning to life and culture in the United States. ISA members will share strategies for navigating academic, social, and cultural aspects of student life, as well as highlight the events, activities, and resources the organization offers throughout the year to help you success at UT Dallas.
+
+Be Globally Engaged!",,0
+P4,"volunteering, community service, social impact",54522327925158,JSOM Healthcare Management Alumni Mixer,"Healthcare Management Alumni Celebration!
+
+Join us for an evening dedicated to celebrating our graduating students and welcoming them into the Healthcare Management alumni community. This special gathering provides an opportunity for alumni, students, faculty, and industry partners to connect, share experiences, and build meaningful professional relationships. Together, we will recognize the achievements of our newest graduates, celebrate the impact of our alumni network, and explore ways to support the next generation of healthcare leaders. We look forward to a night of celebration, networking, and community.",Alumni,1
+P4,"volunteering, community service, social impact",53497175957548,"Workshop Talk with Charissa Terranova, “Biological Bill of Rights: Moholy’s Space-Time Social Democracy”","Artist and designer Laszlo Moholy-Nagy described his last book Vision in Motion (1947) as an attempt to add a ""biological bill of rights"" to the ""politico-social."" This talk explores the meaning of this elliptical but enchanting phrase in the context of Moholy-Nagy's final posthumously published work and the development of the American welfare state in the postwar period.
+
+Charissa N. Terranova is a writer and educator researching nature, biology, and biotechnology in the history of art and architecture. She is a Margaret M. McDermott Distinguished Chair in Art and Aesthetic Studies and Professor of Art and Architectural History in the Bass School of Arts, Humanities, and Technology at the Univeristy of Texas at Dallas. Terranova has authored several books and articles about the interstices of history in the plural, that is histories of art, design, science, and technology.
+
+This event is in-person only. RSVP: Heather.Bowling@utdallas.edu
+
+Image: John J. Kewell, Cultural Work Center, Vision in Motion, p. 361, 1946; Rethinking the Soviet social condenser.",,0
+P4,"volunteering, community service, social impact",53675328668696,"Understanding Risk, Improving Health: Leveraging Technology to Understand and Reduce Health-Risk Behaviors Across Adolescence and Young Adulthood  — Frontiers of BrainHealth Lecture ","Free, Hybrid Event ↗ 
+
+Understanding Risk, Improving Health: Leveraging Technology to Understand and Reduce Health-Risk Behaviors Across Adolescence and Young Adulthood  — Frontiers of BrainHealth Lecture 
+
+Melissa A. Lewis, PhD – Professor, School of Social Work at The University of Texas at Arlington
+
+Dana M. Litt, PhD – Professor, School of Social Work at The University of Texas at Arlington
+
+Adolescence and young adulthood are critical developmental periods during which health-risk behaviors can emerge and become established, with important implications for long-term health and well-being. Advances in digital technology are transforming both how researchers identify the cognitive, social and contextual mechanisms underlying these behaviors and how interventions are developed and delivered to reduce risk.
+
+Host: Franscesca F0ilbey, PhD
+
+Frontiers of BrainHealth is a hybrid speaker series. Register for the season, and you will get a link to the virtual talks as well as available recordings. If you are interested in attending any of the talks in person, please note that you can confirm attendance when we send you a reminder email a few days prior to each talk. 
+
+For more information, visit our FAQs or email brainhealthevents@utdallas.edu.",,0
+P4,"volunteering, community service, social impact",54543067905998,UT Dallas University Address,President Moghe will address the UT Dallas community and unveil the University's new strategic plan.,,0
+P5,"arts, music, culture",53772332995472,Body Combat,"Body Combat is a high-energy, non-contact cardio workout inspired by martial arts and combat sports. Set to powerful music, you’ll punch, kick, and strike your way through a total body workout that builds strength, improves coordination, and leaves you feeling empowered. No experience needed—just bring your energy!",,0
+P5,"arts, music, culture",53772107011948,Zumba© STRONG,"Strong Nation combines body weight, muscle conditioning, cardio, and plyometric training moves synced to original music that has been designed to match every single lunge, squat, and burpee. Maximize your burn with the ultimate 60 minute, four part music inspired HIT workout. Stop counting the reps and start training to the beat!",,0
+P5,"arts, music, culture",53772502085931,Body Combat,"Body Combat is a high-energy, non-contact cardio workout inspired by martial arts and combat sports. Set to powerful music, you’ll punch, kick, and strike your way through a total body workout that builds strength, improves coordination, and leaves you feeling empowered. No experience needed—just bring your energy!",,0
+P5,"arts, music, culture",53772534516997,Zumba ©,"This high energy, dance based class combines Latin-inspired music and dance moves with aerobic exercises. It is designed to be fun and effective for all fitness levels, combining low and high intensity intervals to provide a full body workout.",,1
+P5,"arts, music, culture",53454352319625,Conversational English Class and US Culture,"Want a place to practice your English? ICF offers Conversational English Classes to UTD international students and spouses. The class format will be small group discussions focused on pronunciation, vocabulary, speaking, and listening. You will also be able to learn about American culture. These classes are offered weekly only in the fall and spring semesters.
+
+Registration is not required. You are welcome to attend anytime! 
+
+Event Location: ICP Multipurpose Room, door entrance- across ""Moon Room"" and ""Sun Room"".
+
+ A collaboration between UTD Big Howdy and Intercultural Programs (ICP).
+
+ Be Globally Engaged!
+
+Photo by fauxels | Pexels.com",intercultural community English conversation,1
+P5,"arts, music, culture",53666209531555,Chamber Music,"The Chamber Music Night Concerts feature works for small ensembles performed by students from the String Orchestra, Wind Ensemble, and Class Piano.",classical,1
+P5,"arts, music, culture",53667349742339,Applied Voice and Opera Workshop,"Experience an evening of vocal music celebrating the beauty and diversity of the classical voice, featuring Italian art songs, Spanish canciones, and German Lieder. The first half of our program showcases the artistry and versatility of UTD’s applied voice students song music spanning languages, cultures, and musical traditions.
+Following our solo performances, stay and enjoy beloved opera scenes filled with romance, comedy, and theatrical flair by Donizetti, Mozart, Gilbert & Sullivan, and more as our opera workshop students share their talent, dedication, and expressive power at center stage.",vocal,1
+P5,"arts, music, culture",54310178677032,"Virtual Information Session: Vietnamese International Network of Culture, Education, and Friendship (VINCEF) Orientation ","Join us along with the Vietnamese International Network of Culture, Education, and Friendship (VINCEF) to learn practical tips for transitioning to life and culture in the United States and beginning your studies at UT Dallas. VINCEF members will share guidance on academics, campus life, cultural adjustment, and getting connected with the Vietnamese community at UT Dallas, while highlighting the support, activities, and resources available to help new Vietnamese students feel at home.
+
+Be Globally Engaged!
+
+Photo by Canva.",,1
+P5,"arts, music, culture",53678373967967,Musica Nova: A Celebration of Bach & Mozart,"Robert Xavier Rodríguez, Director
+Mikhail Berestnev, Piano
+
+Students from the University’s Advanced Orchestra and Chamber Music Ensemble perform with UT Dallas faculty and other professional musicians under the direction of composer-conductor Robert Xavier Rodríguez.
+
+Musica Nova: A Celebration of Bach & Mozart
+
+Saturday, December 12, 2026 – 7:30 p.m. in University Theatre – FREE
+
+UT Dallas Students & Guest Artists
+
+Adagio by Mozart & Fugue by Bach in F Major, K. 404a, No. 3
+Adagio by Mozart & Fugue by Bach in E-flat Major, K. 404a, No. 5
+Bach – Piano Concerto in F Minor, BWV 1065
+Mozart – Piano Concerto in C Major, K. 467
+
+View the Event Poster.
+
+Parking Infomation
+For special assistance please contact the ADA Coordinator by phone at 972-883-5331 or email at ADACoordinator@utdallas.edu.
+
+Bios:
+
+Music by Robert Xavier Rodríguez has been performed by conductors such as Sir Neville Marriner, Antal Dorati, Eduardo Mata, James DePriest, Sir Raymond Leppard, Keith Lockhart, Andrew Litton and Leonard Slatkin and by such organizations as the New York City Opera, Brooklyn Academy of Music, Vienna Schauspielhaus, Dallas Opera, Houston Grand Opera, Vienna Schauspielhaus, Israel Philharmonic, Mexico City Philharmonic, Cleveland Orchestra and the Seattle, Houston, Dallas, Pittsburgh, Indianapolis, Baltimore, St. Louis, National, Boston and Chicago Symphonies.  He has received a Guggenheim Fellowship, the Goddard Lieberson Award from the American Academy of Arts and Letters, the Prix Lili Boulanger and the Prix de Composition Prince Pierre de Monaco.  Rodríguez has served as Composer-in-Residence with the San Antonio Symphony and the Dallas Symphony.  Twenty CDs featuring his music have been recorded (1999 Grammy nomination), and his music is published exclusively by G. Schirmer.  He is Professor of Music at the University of Texas at Dallas, where he holds an Endowed Chair of Art and Aesthetic Studies and is Director of the Musica Nova Ensemble.
+
+Pianist Mikhail Berestnev studied at the Russian Academy of Music, TCU (Artist Diploma) and SMU (Performance Diploma).  He has won prizes at the Delphic Games and the Stanislav Neuhaus Competitions in Russia, the Sydney International Competition, the BNDES International Piano Competition in Rio de Janeiro, and the Maria Canals International Piano Competition in Barcelona.  He was also a semifinalist in the Queen Elisabeth International Piano Competition in Brussels.  He has performed with many Russian orchestras as well as the TCU, Sydney, San Angelo and Brazilian Symphonies, the Royal Chamber Orchestra of Wallonia and the Fort Worth Symphony Orchestra.  He is also active in chamber music, including performances with musicians from leading Russian Orchestras such as the Symphony Orchestra of the Bolshoi Theatre and the ensembles Moscow Virtuosi and Musica Viva.
+
+Watch previously streamed Musica Nova performances
+
+Get connected. Join the Bass School mailing list.
+
+Parking for the Theatre:
+
+Use Google Maps to navigate to Parking Structure 3 (PS3) and park in either a Gold or Orange space. Once parked, visit our Venues page to obtain turn-by-turn walking directions to University Theatre.
+
+If you'd like to avoid using the interactive campus map, simply walk south from PS3 and turn left before you reach Jonsson Academic Center (JO). This route avoids stairs. If you turn after you've walked past JO, you'll need to walk down the stairs along the side of the building.
+
+The entrance to University Theatre is on the east side of JO and faces east. There are picnic tables in front of the entrance.",classical,1
+P5,"arts, music, culture",53328496516216,Faculty and Staff Holiday Reception,"Faculty and staff are invited to attend the annual Holiday Reception to enjoy good food, music, and socializing.",,1
