@@ -1,0 +1,2 @@
+# Preserve dataset text formatting
+*.csv -whitespace

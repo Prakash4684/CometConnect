@@ -1,0 +1,27 @@
+{
+    "P1": [
+        "data science",
+        "machine learning",
+        "artificial intelligence"
+    ],
+    "P2": [
+        "career development",
+        "internships",
+        "networking"
+    ],
+    "P3": [
+        "sports",
+        "fitness",
+        "recreation"
+    ],
+    "P4": [
+        "volunteering",
+        "community service",
+        "social impact"
+    ],
+    "P5": [
+        "arts",
+        "music",
+        "culture"
+    ]
+}

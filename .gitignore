@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+
+# Application secrets
+.streamlit/secrets.toml
+
+# Local caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# Legacy production artifacts
+/artifacts/events.csv
+/artifacts/occurrences.csv
+/artifacts/embeddings.npy
+/artifacts/metadata.json
+
+# JupyterLab Desktop local settings
+.jupyter/
