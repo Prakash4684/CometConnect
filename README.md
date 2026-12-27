@@ -76,7 +76,7 @@ Python 3.12 recommended
 - Computational benchmarking
 - Latency and runtime memory analysis
 - Model selection
-- Systematic data redaction for privacy
+- Systematic data redaction via privacy audit
 
 ### Materials/Libraries
 - Python: Programming
