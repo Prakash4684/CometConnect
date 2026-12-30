@@ -1,9 +1,9 @@
 {
     "artifact_schema_version": 2,
     "model_id": "sentence-transformers/all-MiniLM-L6-v2",
-    "generated_at_utc": "2026-12-28T16:44:46.304314+00:00",
-    "number_of_events": 54,
-    "number_of_occurrences": 153,
+    "generated_at_utc": "2026-12-30T14:23:40.136103+00:00",
+    "number_of_events": 60,
+    "number_of_occurrences": 167,
     "embedding_dimension": 384,
     "embedding_dtype": "float32",
     "normalized_embeddings": true,
@@ -62,9 +62,15 @@
         "54302545676363",
         "54797996172742",
         "53922155131412",
-        "54797312244614"
+        "54797312244614",
+        "53136426014061",
+        "54304475717046",
+        "54800124799513",
+        "54780504763469",
+        "54799343372457",
+        "54474655353888"
     ],
-    "events_checksum": "10ea73a431f84978aef5aa0ab0e6f34c278ad0e4589efe6e9942e375d1e36569",
-    "occurrences_checksum": "c48e7408969a4847d055c63f1f33187536e9a894af664685ecec519ac0ea1eb9",
-    "embeddings_checksum": "74ace552aa6246eea1bc8b7349eed16ac145282ddddd8597329ee6c0b9500734"
+    "events_checksum": "c38ba92c758a039d929856ead6b1f207188aba7e057f4076dd8bcf67d8c1c920",
+    "occurrences_checksum": "e0facc47d6b57acd4156796f2ff07f2ddf7faae837e7199563d51ee57c0ca080",
+    "embeddings_checksum": "7bea67b17132de5c8dc23c0741482474417dd774946c2da892448238f9834175"
 }
