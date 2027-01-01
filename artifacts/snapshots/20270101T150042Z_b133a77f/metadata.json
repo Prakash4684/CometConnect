@@ -1,9 +1,9 @@
 {
     "artifact_schema_version": 2,
     "model_id": "sentence-transformers/all-MiniLM-L6-v2",
-    "generated_at_utc": "2026-12-30T14:23:40.136103+00:00",
-    "number_of_events": 60,
-    "number_of_occurrences": 167,
+    "generated_at_utc": "2027-01-01T15:00:42.436200+00:00",
+    "number_of_events": 67,
+    "number_of_occurrences": 172,
     "embedding_dimension": 384,
     "embedding_dtype": "float32",
     "normalized_embeddings": true,
@@ -12,12 +12,12 @@
         "54744336607874",
         "54797332936153",
         "53452646878841",
-        "52118180250222",
-        "54256998669409",
         "54673433508596",
         "54474585612593",
         "54098053287395",
         "54426175980921",
+        "52118180250222",
+        "54256998669409",
         "54098130615412",
         "54098272416010",
         "54657302327007",
@@ -68,9 +68,16 @@
         "54800124799513",
         "54780504763469",
         "54799343372457",
-        "54474655353888"
+        "54474655353888",
+        "54797737521637",
+        "54543099170137",
+        "54729829728840",
+        "54781160270398",
+        "54474668326868",
+        "53931772353964",
+        "53693471935794"
     ],
-    "events_checksum": "c38ba92c758a039d929856ead6b1f207188aba7e057f4076dd8bcf67d8c1c920",
-    "occurrences_checksum": "e0facc47d6b57acd4156796f2ff07f2ddf7faae837e7199563d51ee57c0ca080",
-    "embeddings_checksum": "7bea67b17132de5c8dc23c0741482474417dd774946c2da892448238f9834175"
+    "events_checksum": "ba94b7b4a0902afed47191f9d9edd4537fad0f19f8a0924ce839a26338a5cf95",
+    "occurrences_checksum": "8b22b79657aa2a5202b7896a94358da378e62c7f48d859e10906f0ab937072ea",
+    "embeddings_checksum": "96bb097ac24fa7a1793ec095201ef9b07d24169cf06b0bd9ee0532863aff7424"
 }
